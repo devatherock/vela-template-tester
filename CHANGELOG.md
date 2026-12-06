@@ -36,6 +36,7 @@
 - chore(deps): update alpine docker tag to v3.24.4
 - fix(deps): update module github.com/sirupsen/logrus to v1.10.2
 - fix(deps): update go.starlark.net digest to d911e04
+- chore(deps): update alpine docker tag to v3.25.0
 
 ### Removed
 - Trailing spaces in yaml files
