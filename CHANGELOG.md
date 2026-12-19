@@ -38,6 +38,7 @@
 - fix(deps): update go.starlark.net digest to d911e04
 - chore(deps): update alpine docker tag to v3.25.0
 - fix(deps): update go.starlark.net digest to a2370b7
+- chore(deps): update alpine docker tag to v3.25.1
 
 ### Removed
 - Trailing spaces in yaml files
