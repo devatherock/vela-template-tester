@@ -9,7 +9,7 @@ require (
 	github.com/sirupsen/logrus v1.10.2
 	github.com/stretchr/testify v1.12.1
 	github.com/urfave/cli/v2 v2.27.7
-	go.starlark.net v0.0.0-20261204002516-d911e04ae551
+	go.starlark.net v0.0.0-20261216210017-a2370b75088e
 	gopkg.in/yaml.v2 v2.4.0
 )
 
