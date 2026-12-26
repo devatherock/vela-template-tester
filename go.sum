@@ -136,6 +136,8 @@ go.starlark.net v0.0.0-20261204002516-d911e04ae551 h1:HJ4eJ/kjMacmLw8yAMHss+n7J1
 go.starlark.net v0.0.0-20261204002516-d911e04ae551/go.mod h1:Iue6g6iirlfLoVi/DYCi5/x0h/bAOuWF3dULTKpt2Vo=
 go.starlark.net v0.0.0-20261216210017-a2370b75088e h1:JXHUt68Ke9CzCQGcCJKWuk7qZSAnp/3rGKtSghnSLRo=
 go.starlark.net v0.0.0-20261216210017-a2370b75088e/go.mod h1:Iue6g6iirlfLoVi/DYCi5/x0h/bAOuWF3dULTKpt2Vo=
+go.starlark.net v0.0.0-20261221180255-43101ead1d42 h1:wRVoGafKFJGPHtZ1OG0+SBVtZrlf1No3UP2H1O6UW4Q=
+go.starlark.net v0.0.0-20261221180255-43101ead1d42/go.mod h1:Iue6g6iirlfLoVi/DYCi5/x0h/bAOuWF3dULTKpt2Vo=
 go.yaml.in/yaml/v3 v3.0.5 h1:N6y/pJk8buWs9NY5ERU2HSMfm+IuD/OtfdAnq6kESPw=
 go.yaml.in/yaml/v3 v3.0.5/go.mod h1:HVTZu1O7/Vkt2N+BFy8Zza+lnLsABggaTM2ZpNIGuKg=
 golang.org/x/crypto v0.0.0-20190308221718-c2843e01d9a2/go.mod h1:djNgcEr1/C05ACkg1iLfiJU5Ep61QUkGW8qpdssI0+w=
